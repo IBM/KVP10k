@@ -17,7 +17,7 @@ dependencies = [
     "torch==2.11.0",
     "torchvision==0.26.0",
     "torchaudio==2.11.0",
-    "transformers==5.10.0",
+    "transformers==5.25.0",
     "tokenizers==0.22.2",
     "lightning==2.6.6",
     "pytorch-lightning==2.6.6",
