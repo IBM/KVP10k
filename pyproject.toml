@@ -14,7 +14,7 @@ dependencies = [
     "Pillow~=10.2.0",
     "pandas~=2.2.1",
     "matplotlib==3.8.3",
-    "torch==2.11.0",
+    "torch==2.13.0",
     "torchvision==0.26.0",
     "torchaudio==2.11.0",
     "transformers==5.10.0",
